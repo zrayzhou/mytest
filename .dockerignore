@@ -1,0 +1,6 @@
+target/
+.git/
+.gitignore
+.agentflow/
+*.md
+implementation.md
